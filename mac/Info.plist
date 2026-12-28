@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>LampDesk</string>
+<key>CFBundleDisplayName</key><string>Light Bar</string>
+<key>CFBundleName</key><string>Light Bar</string>
+<key>CFBundleIdentifier</key><string>local.lampdesk.companion</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.1</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>LightBar.icns</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Advertise LampDesk and send light controls to the Android app when you press Start.</string>
+<key>NSBluetoothPeripheralUsageDescription</key><string>Send light controls to your phone over Bluetooth.</string>
+</dict></plist>
